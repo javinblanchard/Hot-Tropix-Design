@@ -1,5 +1,22 @@
 const initializeAccessibility = () => {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('header h6').forEach(heading => {
+    const label = document.createElement('span');
+    label.className = 'ht-phone-label';
+    label.textContent = heading.textContent;
+    heading.replaceWith(label);
+  });
+  document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+    if (!link.textContent.trim() && !link.hasAttribute('aria-label')) link.setAttribute('aria-label', 'Call Hot Tropix Auto Spa at (614) 582-1971');
+  });
+  const footer = document.querySelector('footer');
+  if (footer && !footer.querySelector('a[href="/accessibility.html"]')) {
+    const help = document.createElement('a');
+    help.href = '/accessibility.html';
+    help.className = 'ht-accessibility-help';
+    help.textContent = 'Accessibility assistance';
+    (footer.querySelector('.copy-right') || footer).append(help);
+  }
   document.querySelectorAll('img[src$="prev.svg"], img[src$="next.svg"]').forEach(image => { image.alt = ''; });
   const introduction = document.querySelector('body > p.visually-hidden');
   if (introduction) document.querySelector('main')?.prepend(introduction);

@@ -81,6 +81,12 @@ try {
     }
   }
   await page.goto('http://127.0.0.1:8092/');
+  assert.equal(await page.locator('behold-widget').count(), 0);
+  assert.equal(await page.locator('#instagram a[href*="/reel/"]').count(), 6);
+  assert.equal(await page.locator('#instagram img').count(), 5);
+  await page.locator('#instagram').scrollIntoViewIfNeeded();
+  await page.locator('#instagram img').evaluateAll(images => images.forEach(image => { image.loading = 'eager'; }));
+  await page.waitForFunction(() => Array.from(document.querySelectorAll('#instagram img')).every(image => image.complete && image.naturalWidth > 0));
   await page.route('https://formspree.io/**', route => route.fulfill({status: 500, contentType: 'application/json', body: '{"errors":[{"message":"Test submission failed"}]}' }));
   await page.locator('#name').fill('Accessibility test');
   await page.locator('#email').fill('test@example.com');

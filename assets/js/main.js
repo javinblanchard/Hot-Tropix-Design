@@ -53,7 +53,6 @@
     swiperInit();
     modalVideo();
     scrollUp();
-    textAnimation();
   });
 
   $(window).on("scroll", function () {
@@ -417,12 +416,12 @@ function mainNav() {
   function textAnimation() {
     if ($.exists(".text-hover-animaiton")) {
       const $textAnimationElements = $(".text-hover-animaiton").not(
-        ".ak-nav_list .text-hover-animaiton, .ht-footer-panel .text-hover-animaiton"
+        ".ak-nav_list .text-hover-animaiton, .ht-footer-panel .text-hover-animaiton, p"
       );
       if ($textAnimationElements.length > 0) {
         $textAnimationElements.each((index, element) => {
           const $element = $(element);
-          if (!$element.attr('aria-label')) $element.attr('aria-label', $element.text().trim());
+          if ($element.is('a,button') && !$element.attr('aria-label')) $element.attr('aria-label', $element.text().trim());
           const isBlackText = $element.hasClass("black");
           const isWhiteText = $element.hasClass("white");
           const splitType = "words chars";
