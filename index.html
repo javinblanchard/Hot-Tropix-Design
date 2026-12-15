@@ -111,10 +111,12 @@
         ]
   }
   </script>
+    <link rel="stylesheet" href="/assets/css/accessibility.css">
 </head>
 
 
 <body class="home-page">
+    <a class="ht-skip-link" href="#main-content">Skip to main content</a>
     <p class="visually-hidden">
         Hot Tropix Auto Spa specializes in vehicle wraps, vehicle graphics, custom lettering,
         paint protection film (PPF), ceramic coating, and professional auto
@@ -147,7 +149,7 @@
                 <div class="ak-main_header_in">
                     <div class="ak-main-header-left">
                         <a class="ak-site_branding" href="/">
-                            <img src="assets/img/logo.svg" alt="...">
+                            <img src="assets/img/logo.svg" alt="Hot Tropix Auto Spa home">
                         </a>
                     </div>
                     <div class="ak-main-header-center">
@@ -198,7 +200,7 @@
                                         <div class="d-flex align-items-center gap-3">
                                             <div class="heartbeat-icon">
                                                 <span class="ak-heartbeat-btn"><img src="assets/img/phone.svg"
-                                                        alt="..."></span>
+                                                        alt=""></span>
                                             </div>
                                             <h6>(614) 582-1971</h6>
                                         </div>
@@ -240,7 +242,7 @@
                         <a href="tel:+16145821971">
                             <div class="d-flex align-items-center gap-3">
                                 <div class="heartbeat-icon">
-                                    <span class="ak-heartbeat-btn"><img src="assets/img/phone.svg" alt="..."></span>
+                                    <span class="ak-heartbeat-btn"><img src="assets/img/phone.svg" alt=""></span>
                                 </div>
                                 <h6>(614) 582-1971</h6>
                             </div>
@@ -251,6 +253,7 @@
         </div>
         <div class="nav-bar-border"></div>
     </header>
+    <main id="main-content" tabindex="-1">
     <!-- End Header Section -->
 
     <!-- Start Hero -->
@@ -343,7 +346,7 @@
     <div class="container">
         <div class="center-section-heading">
             <div class="ak-section-heading ak-style-1 d-flex justify-content-center">
-                <div class="background-text">
+                <div class="background-text" aria-hidden="true">
                     SERVICES
                 </div>
                 <div class="text-md-center">
@@ -494,7 +497,7 @@ looking new for years.</p>
         <div class="container">
             <div class="center-section-heading" data-aos="fade-up">
                 <div class="ak-section-heading ak-style-1 d-flex justify-content-center">
-                    <div class="background-text" data-aos="fade-left" data-aos-delay="200" data-aos-duration="1000">
+                    <div class="background-text" aria-hidden="true" data-aos="fade-left" data-aos-delay="200" data-aos-duration="1000">
                         GALLERY
                     </div>
                     <div class="text-md-center">
@@ -509,16 +512,15 @@ looking new for years.</p>
             <div class="ak-height-30 ak-height-lg-20"></div>
 
             <!-- Filter pills -->
-            <div class="ht-gallery-filters" role="tablist" aria-label="Gallery filters">
-                <button class="ht-filter is-active" type="button" data-filter="all" role="tab"
-                    aria-selected="true">All</button>
-                <button class="ht-filter" type="button" data-filter="graphics" role="tab">Graphics</button>
-                <button class="ht-filter" type="button" data-filter="lettering" role="tab">Lettering</button>
-                <button class="ht-filter" type="button" data-filter="ppf" role="tab">PPF</button>
-                <!-- <button class="ht-filter" type="button" data-filter="ceramic" role="tab">Ceramic</button> -->
-                <button class="ht-filter" type="button" data-filter="wraps" role="tab">Wraps</button>
-                <button class="ht-filter" type="button" data-filter="signage" role="tab">Signage</button>
-                <button class="ht-filter" type="button" data-filter="pinstriping" role="tab">Pinstriping</button>
+            <div class="ht-gallery-filters" role="group" aria-label="Gallery filters">
+                <button class="ht-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+                <button class="ht-filter" type="button" data-filter="graphics" aria-pressed="false">Graphics</button>
+                <button class="ht-filter" type="button" data-filter="lettering" aria-pressed="false">Lettering</button>
+                <button class="ht-filter" type="button" data-filter="ppf" aria-pressed="false">PPF</button>
+                <!-- <button class="ht-filter" type="button" data-filter="ceramic" aria-pressed="false">Ceramic</button> -->
+                <button class="ht-filter" type="button" data-filter="wraps" aria-pressed="false">Wraps</button>
+                <button class="ht-filter" type="button" data-filter="signage" aria-pressed="false">Signage</button>
+                <button class="ht-filter" type="button" data-filter="pinstriping" aria-pressed="false">Pinstriping</button>
             </div>
 
             <div class="ak-height-30 ak-height-lg-20"></div>
@@ -1117,7 +1119,7 @@ looking new for years.</p>
     <div class="container">
         <div class="center-section-heading" data-aos="fade-up">
             <div class="ak-section-heading ak-style-1 d-flex justify-content-center">
-                <div class="background-text" data-aos="fade-left" data-aos-delay="200" data-aos-duration="1000">
+                <div class="background-text" aria-hidden="true" data-aos="fade-left" data-aos-delay="200" data-aos-duration="1000">
                     PORTFOLIO
                 </div>
                 <div class="text-md-center">
@@ -1250,15 +1252,16 @@ looking new for years.</p>
             <div class="ak-height-25 ak-height-lg-20"></div>
             <div class="contact-form" data-aos="fade-up" data-aos-delay="750">
                 <div id="ak-alert"></div>
+                <p>All fields are required.</p>
                 <form action="https://formspree.io/f/mwvpgegn" method="POST" id="contactForm">
                     <div class="from-inputs">
                         <div class="type_1">
                             <label for="name" class="form-label">Your Name</label>
-                            <input type="text" name="Customer Name" id="name" placeholder="John Doe" required>
+                            <input type="text" name="Customer Name" id="name" autocomplete="name" placeholder="John Doe" required>
                         </div>
                         <div class="type_1">
                             <label for="email" class="form-label">Email</label>
-                            <input type="email" name="Email Address" id="email" placeholder="johndoe@example.com"
+                            <input type="email" name="Email Address" id="email" autocomplete="email" placeholder="johndoe@example.com"
                                 required>
                         </div>
                     </div>
@@ -1286,9 +1289,9 @@ looking new for years.</p>
                     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
 
                     <div class="ak-height-40 ak-height-lg-20"></div>
-                    <div class="loading" style="display:none;">Loading</div>
-                    <div class="error-message" style="display:none;"></div>
-                    <div class="sent-message" style="display:none;">Your message has been sent. Thank you!</div>
+                    <div class="loading" role="status" style="display:none;">Loading</div>
+                    <div class="error-message" role="alert" style="display:none;"></div>
+                    <div class="sent-message" role="status" style="display:none;">Your message has been sent. Thank you!</div>
                     <button type="submit" id="submit" name="submit" class="common-btn d-flex mx-auto">Send
                         Message</button>
                 </form>
@@ -1311,6 +1314,7 @@ looking new for years.</p>
 
     <!-- Start Footer -->
     <div class="ak-height-125 ak-height-lg-80"></div>
+    </main>
     <footer class="footer style-1 footer-bg ht-site-footer">
         <div class="container">
             <div class="ak-height-100 ak-height-lg-50"></div>
@@ -1410,7 +1414,7 @@ looking new for years.</p>
             <div class="ak-video-popup-container">
                 <div class="ak-video-popup-align">
                     <div class="embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" src="about:blank"></iframe>
+                        <iframe title="Video player" class="embed-responsive-item" src="about:blank"></iframe>
                     </div>
                 </div>
                 <div class="ak-video-popup-close"></div>
@@ -1490,16 +1494,6 @@ looking new for years.</p>
 
     <script>
         (function () {
-            // Lightbox
-            const galleryEl = document.getElementById("htGallery");
-            if (galleryEl && window.lightGallery) {
-                lightGallery(galleryEl, {
-                    selector: ".ht-gallery-item",
-                    download: false,
-                    speed: 350
-                });
-            }
-
             // Filters
             const buttons = document.querySelectorAll(".ht-filter");
             const items = document.querySelectorAll("#htGallery .ht-gallery-item");
@@ -1507,7 +1501,7 @@ looking new for years.</p>
             function setActive(btn) {
                 buttons.forEach(b => {
                     b.classList.toggle("is-active", b === btn);
-                    b.setAttribute("aria-selected", b === btn ? "true" : "false");
+                    b.setAttribute("aria-pressed", b === btn ? "true" : "false");
                 });
             }
 
@@ -1531,6 +1525,7 @@ looking new for years.</p>
             applyFilter("all");
         })();
     </script>
+    <script src="/assets/js/accessibility.js"></script>
 </body>
 
 </html>

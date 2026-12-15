@@ -422,6 +422,7 @@ function mainNav() {
       if ($textAnimationElements.length > 0) {
         $textAnimationElements.each((index, element) => {
           const $element = $(element);
+          if (!$element.attr('aria-label')) $element.attr('aria-label', $element.text().trim());
           const isBlackText = $element.hasClass("black");
           const isWhiteText = $element.hasClass("white");
           const splitType = "words chars";
@@ -930,7 +931,7 @@ function mainNav() {
     const portfolioSpacer = document.getElementById("Portfolio");
     const portfolioSection = portfolioSpacer && portfolioSpacer.nextElementSibling;
     const footer = document.querySelector("footer");
-    if (portfolioSpacer && portfolioSection && footer) footer.before(portfolioSpacer, portfolioSection);
+    if (portfolioSpacer && portfolioSection && footer) document.querySelector('main').append(portfolioSpacer, portfolioSection);
   }
 
   document.querySelectorAll('.ak-site_branding img[alt="..."]').forEach(img => img.alt = "Hot Tropix Auto Spa");
@@ -948,7 +949,7 @@ function mainNav() {
   }
 
   const mainTarget = document.querySelector(".sticky-content") || document.querySelector("#Services");
-  if (mainTarget && !mainTarget.id) mainTarget.id = "main-content";
+  if (mainTarget && !mainTarget.id && !document.getElementById("main-content")) mainTarget.id = "main-content";
 
   if (!document.querySelector(".ht-mobile-callbar")) {
     const callbar = document.createElement("a");
