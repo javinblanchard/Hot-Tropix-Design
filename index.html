@@ -44,17 +44,6 @@
     <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest" />
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18403630469"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'AW-18403630469');
-    </script>
-    <script src="assets/js/google-ads-phone.js"></script>
-
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/plugins/lightgallery.min.css" />
     <link rel="stylesheet" href="assets/css/plugins/swiper.min.css" />
@@ -112,6 +101,8 @@
   }
   </script>
     <link rel="stylesheet" href="/assets/css/accessibility.css">
+    <link rel="stylesheet" href="/assets/css/privacy.css">
+    <script defer src="/assets/js/privacy-consent.js"></script>
 </head>
 
 
@@ -1187,6 +1178,7 @@ looking new for years.</p>
                 <div id="ak-alert"></div>
                 <p>All fields are required.</p>
                 <form action="https://formspree.io/f/mwvpgegn" method="POST" id="contactForm">
+                    <p class="ht-form-privacy">We use your details to respond to your inquiry. Our form is processed by Formspree. Please avoid sensitive information. <a href="/privacy.html">Read our privacy policy</a>. Advertising measurement is optional.</p>
                     <div class="from-inputs">
                         <div class="type_1">
                             <label for="name" class="form-label">Your Name</label>
@@ -1400,11 +1392,7 @@ looking new for years.</p>
                     hide(loading);
 
                     if (res.ok) {
-                        gtag('event', 'conversion', {
-                            'send_to': 'AW-18403630469/8hj8CO2V5OUcEIW7xMdE'
-                        });
-                        window.dataLayer = window.dataLayer || [];
-                        window.dataLayer.push({ event: 'contact_form_submit', page: location.pathname });
+                        if (window.hotTropixTrackConversion) window.hotTropixTrackConversion();
 
                         show(sentBox);
                         form.reset();
@@ -1459,6 +1447,7 @@ looking new for years.</p>
         })();
     </script>
     <script src="/assets/js/accessibility.js"></script>
+    <nav class="ht-privacy-links" aria-label="Privacy"><a href="/privacy.html">Privacy policy</a><button type="button" data-privacy-settings>Privacy settings / Opt out of advertising</button></nav>
 </body>
 
 </html>

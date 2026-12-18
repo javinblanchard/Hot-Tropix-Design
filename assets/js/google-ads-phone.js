@@ -48,6 +48,7 @@
   }
 
   function applyGoogleForwardingNumber(formattedNumber, mobileNumber) {
+    if (!window.hotTropixAdsAllowed || !window.hotTropixAdsAllowed()) return;
     if (!formattedNumber) return;
 
     window.hotTropixForwardingNumber = {
@@ -72,7 +73,7 @@
 
   window.hotTropixApplyGoogleForwardingNumber = applyGoogleForwardingNumber;
 
-  if (typeof gtag === "function") {
+  if (window.hotTropixAdsAllowed && window.hotTropixAdsAllowed() && typeof gtag === "function") {
     gtag("config", "AW-18403630469/nWKiCLoR4uUcEIW7xMdE", {
       phone_conversion_number: "(614) 582-1971",
       phone_conversion_callback: applyGoogleForwardingNumber

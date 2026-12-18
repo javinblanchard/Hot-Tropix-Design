@@ -9,17 +9,6 @@
     <link href="./img/favicon.svg" rel="icon">
     <link href="./img/favicon.png" rel="apple-touch-icon">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18403630469"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'AW-18403630469');
-    </script>
-    <script src="../assets/js/google-ads-phone.js"></script>
-
     <!-- Open Graph -->
     <meta property="og:title" content="Hot Tropix Auto Spa – Vinyl Signs & Vehicle Lettering in Westerville, OH">
     <meta property="og:description" content="Custom vinyl graphics, vehicle lettering, and storefront signs. Proudly serving the Greater Columbus area with bold, professional designs.">
@@ -111,6 +100,8 @@
 
     </style>    
     
+    <link rel="stylesheet" href="/assets/css/privacy.css">
+    <script defer src="/assets/js/privacy-consent.js"></script>
 </head>
 <body class="index-page">
     <!-- Preloader -->
@@ -300,11 +291,8 @@
                 <p>Behind the scenes, wraps, details, and transformations</p>
                 </div>
 
-                <!-- Behold widget -->
-                <behold-widget feed-id="gQYdWjy66AogzfjzsMaf"></behold-widget>
-
                 <div class="text-center mt-4">
-                <a href="https://www.instagram.com/YOUR_HANDLE/"
+                <a href="https://www.instagram.com/hottropixautospa/"
                     target="_blank"
                     rel="noopener"
                     class="btn btn-outline-dark">
@@ -621,6 +609,7 @@
 
                  <div class="col-lg-8">
                     <form id="contactForm" class="php-email-form" action="https://formspree.io/f/mwvpgegn" method="POST" data-aos="fade-up" data-aos-delay="200">
+                    <p class="ht-form-privacy">We use your details to respond to your inquiry. Our form is processed by Formspree. Please avoid sensitive information. <a href="/privacy.html">Read our privacy policy</a>. Advertising measurement is optional.</p>
                         <div class="row gy-4">
 
                         <div class="col-md-6">
@@ -830,12 +819,7 @@
 
     <!-- Main JS File -->
     <script src="./js/main.js"></script>
-    <script>
-    (() => {
-        const d=document,s=d.createElement("script");s.type="module";
-        s.src="https://w.behold.so/widget.js";d.head.append(s);
-    })();
-    </script>
+
     <script>
   (function () {
     const form = document.getElementById("contactForm");
@@ -891,5 +875,6 @@
   })();
 </script>
 
+    <nav class="ht-privacy-links" aria-label="Privacy"><a href="/privacy.html">Privacy policy</a><button type="button" data-privacy-settings>Privacy settings / Opt out of advertising</button></nav>
 </body>
 </html>

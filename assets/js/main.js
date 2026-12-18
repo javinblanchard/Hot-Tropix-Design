@@ -990,8 +990,7 @@ function mainNav() {
 
   if (body.classList.contains("service-page")) {
     const file = location.pathname.split("/").pop();
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({event: "service_view", service: file.replace(/\.html$/, "")});
+    if (window.hotTropixTrackEvent) window.hotTropixTrackEvent({event: "service_view", service: file.replace(/\.html$/, "")});
     const titleWrap = document.querySelector(".common-page-title");
     const titleContainer = titleWrap && titleWrap.closest(".container");
     const seoHeading = document.querySelector(".sticky-content h1.visually-hidden");
@@ -1103,15 +1102,13 @@ function mainNav() {
 
     document.querySelectorAll(".ht-filter").forEach(button => button.addEventListener("click", function () {
       expanded = false;
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({event: "gallery_filter", filter: button.dataset.filter || "all"});
+      if (window.hotTropixTrackEvent) window.hotTropixTrackEvent({event: "gallery_filter", filter: button.dataset.filter || "all"});
       requestAnimationFrame(applyGalleryLimit);
     }));
     if (moreButton) moreButton.addEventListener("click", function () {
       expanded = !expanded;
       applyGalleryLimit();
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({event: "gallery_expand", expanded});
+      if (window.hotTropixTrackEvent) window.hotTropixTrackEvent({event: "gallery_expand", expanded});
     });
     applyGalleryLimit();
   }
@@ -1127,12 +1124,10 @@ function mainNav() {
     const link = event.target.closest("a");
     if (!link) return;
     if (link.href.startsWith("tel:")) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({event: "phone_click", page: location.pathname, cta_location: link.dataset.ctaLocation || "content"});
+      if (window.hotTropixTrackEvent) window.hotTropixTrackEvent({event: "phone_click", page: location.pathname, cta_location: link.dataset.ctaLocation || "content"});
     }
     if (link.href.includes("maps.apple.com")) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({event: "directions_click", page: location.pathname});
+      if (window.hotTropixTrackEvent) window.hotTropixTrackEvent({event: "directions_click", page: location.pathname});
     }
   });
 

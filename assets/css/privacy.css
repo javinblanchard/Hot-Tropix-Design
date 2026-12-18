@@ -1,0 +1,17 @@
+.ht-privacy-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 24px; padding: 24px 16px; background: #101010; color: #fff; font: 16px/1.5 Arial, sans-serif; }
+.ht-privacy-links a, .ht-privacy-links button { color: #fff; background: transparent; border: 0; padding: 8px; font: inherit; text-decoration: underline; cursor: pointer; }
+.ht-consent { box-sizing: border-box; width: min(640px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow-y: auto; margin: auto; padding: 28px; border: 2px solid #a9a1ff; border-radius: 12px; background: #171522; color: #fff; font: 16px/1.6 Arial, sans-serif; z-index: 2147483647; }
+.ht-consent::backdrop { background: rgba(0,0,0,.75); }
+.ht-consent h2 { margin: 0 0 16px; color: #fff; font: bold 26px/1.25 Arial, sans-serif; }
+.ht-consent p { margin: 0 0 16px; color: #fff; font: inherit; }
+.ht-consent a { color: #c9c3ff; text-decoration: underline; }
+.ht-consent [hidden] { display: none; }
+.ht-consent-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.ht-consent-actions button { flex: 1 1 190px; min-height: 48px; padding: 12px 16px; border: 2px solid #c9c3ff; border-radius: 6px; color: #fff; background: #332b63; font: bold 16px/1.4 Arial, sans-serif; cursor: pointer; }
+.ht-consent-actions button:hover { background: #494078; }
+.ht-consent-actions button:disabled { opacity: .6; cursor: not-allowed; }
+.ht-consent :focus-visible, .ht-privacy-links :focus-visible { outline: 3px solid #ffdb66; outline-offset: 3px; }
+.ht-form-privacy { font-size: 16px; line-height: 1.6; margin-block: 20px; color: #fff; }
+.ht-form-privacy a { color: #c9c3ff; text-decoration: underline; }
+@media (max-width: 480px) { .ht-consent { padding: 20px; } .ht-consent-actions button { flex-basis: 100%; } }
+@media (max-width: 991px) { .ht-privacy-links { padding-bottom: calc(100px + env(safe-area-inset-bottom)); } }
