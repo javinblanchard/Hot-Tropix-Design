@@ -115,7 +115,7 @@ function mainNav() {
   // ================================
   // ✅ CLOSE MENU AFTER LINK CLICK (NEW)
   // ================================
-  $(".ak-nav_list > li:not(.menu-item-has-children) > a, .ak-nav_list .menu-item-has-children ul a").on("click", function () {
+  $(".ak-nav_list a").on("click", function () {
     if (window.matchMedia("(max-width: 1199.98px)").matches) {
       closeMobileMenu();
     }
@@ -936,7 +936,7 @@ function mainNav() {
   document.querySelectorAll('.ak-site_branding img[alt="..."]').forEach(img => img.alt = "Hot Tropix Auto Spa");
   document.querySelectorAll('img[src$="phone.svg"][alt="..."]').forEach(img => img.alt = "");
   document.querySelectorAll('a[href*="instagram.com"]').forEach(link => {
-    if (!link.getAttribute("aria-label")) link.setAttribute("aria-label", "Hot Tropix Auto Spa on Instagram");
+    if (!link.getAttribute("aria-label") && !link.textContent.trim()) link.setAttribute("aria-label", "Hot Tropix Auto Spa on Instagram");
   });
 
   if (!document.querySelector(".ht-skip-link")) {
@@ -977,11 +977,29 @@ function mainNav() {
     "signage.html": "../img/gallery/corporate-wall-mural-installation-1280.webp",
     "pinstriping.html": "../img/gallery/graphics-1-1280.webp"
   };
+  const serviceImageDescriptions = {
+  "featured.jpeg": "Red sports car with a black hood in a vehicle workshop",
+  "wraps-kevins-car-repair.jpg": "Kevin's Car Repair commercial truck wrap installed by Hot Tropix Auto Spa",
+  "wow-windowboxes-truck-wrap.jpg": "WOW Windowboxes commercial box truck wrap installed in the shop",
+  "ford-mobile-service-van-wrap.jpg": "Ford Mobile Service van wrap with blue and yellow commercial graphics",
+  "coughlin-cars-shuttle-wrap.jpg": "Coughlin Cars commercial shuttle wrap with red and black graphics",
+  "graphics-14.jpg": "Red Dodge Challenger with wide silver stripes across the hood and roof",
+  "accurate-hvac-van-lettering.jpg": "Accurate HVAC red van with white commercial lettering and logo graphics",
+  "clear-water-pools-box-truck.jpg": "Clear Water Pools box truck with logo, services, website, and phone lettering",
+  "lettering-5.jpeg": "Dark blue pickup with white Kevin's Car Repair logo and contact lettering",
+  "ppf-3.jpg": "Front view of a white Tesla in a vehicle workshop",
+  "graphics-9.jpg": "Black Chevrolet Camaro with a matte gray hood graphic and red accents",
+  "corporate-wall-mural-installation.jpg": "Installer applying a large corporate wall mural inside a commercial facility",
+  "corporate-wall-graphics-installation.jpg": "Installer fitting custom branded wall graphics in a commercial workspace",
+  "graphics-1.jpg": "Black Dodge Charger with wide silver racing stripes across the hood and bumper",
+  "graphics-15.jpg": "Dark Ford Mustang with bright blue racing stripes across the hood and bumper",
+  "graphics-10.jpg": "Rear view of a black Camaro convertible with gray and red trunk stripes"
+};
   const serviceWork = {
     "vehicle-wraps.html": ["featured.jpeg", "wraps-kevins-car-repair.jpg", "wow-windowboxes-truck-wrap.jpg"],
     "vehicle-graphics.html": ["ford-mobile-service-van-wrap.jpg", "coughlin-cars-shuttle-wrap.jpg", "graphics-14.jpg"],
     "vehicle-lettering.html": ["accurate-hvac-van-lettering.jpg", "clear-water-pools-box-truck.jpg", "lettering-5.jpeg"],
-    "ppf.html": ["ppf-3.jpg", "ppf-5.jpg"],
+    "ppf.html": ["ppf-3.jpg"],
     "ceramic-coating.html": ["featured.jpeg", "graphics-9.jpg"],
     "vehicle-detailing.html": ["featured.jpeg", "graphics-9.jpg"],
     "signage.html": ["corporate-wall-mural-installation.jpg", "corporate-wall-graphics-installation.jpg", "clear-water-pools-box-truck.jpg"],
@@ -1029,7 +1047,7 @@ function mainNav() {
       workSection.setAttribute("aria-labelledby", "service-work-title");
       const cards = serviceWork[file].map((name, index) => {
         const stem = name.replace(/\.[^.]+$/, "");
-        return `<figure><img src="assets/img/gallery/${name}" srcset="assets/img/gallery/${stem}-640.webp 640w, assets/img/gallery/${stem}-1280.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), 33vw" loading="lazy" decoding="async" alt="${titleWrap?.querySelector('.page-title')?.textContent || 'Hot Tropix'} project example ${index + 1}"></figure>`;
+        return `<figure><img src="assets/img/gallery/${name}" srcset="assets/img/gallery/${stem}-640.webp 640w, assets/img/gallery/${stem}-1280.webp 1280w" sizes="(max-width: 767px) calc(100vw - 48px), 33vw" loading="lazy" decoding="async" alt="${serviceImageDescriptions[name]}"></figure>`;
       }).join("");
       workSection.innerHTML = `<p class="ht-section-kicker">Recent work</p><h2 id="service-work-title">See the service in action</h2><div class="ht-service-work-grid">${cards}</div>`;
       ctaContainer.before(workSection);

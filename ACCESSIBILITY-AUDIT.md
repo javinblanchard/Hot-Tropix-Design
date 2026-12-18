@@ -1,5 +1,54 @@
 # Accessibility Audit
 
+## December 18, 2026 follow-up
+
+Reviewed the 13 currently published HTML pages, including the privacy policy and
+terms added since the original audit. Added repeatable checks in
+`tools/audit-accessibility-current.mjs` and
+`tools/test-accessibility-interactions.mjs`; detailed scanner results are in
+`tools/accessibility-current-results.json`.
+
+Corrected low-contrast code text in the privacy policy; service actions clipped
+by their hover-only positioning; and a contact email that overflowed with
+increased text spacing. Service actions now stay in normal document flow with
+descriptive accessible names. Updated generic photo descriptions using visual
+inspection, including the dynamically generated service galleries. Instagram
+post links retain their visible project descriptions instead of receiving the
+same generic profile label.
+
+Kept keyboard focus inside the privacy dialog and restored it on dismissal.
+The mobile navigation now identifies itself as a modal dialog while open and
+isolates all background branches, including the newer legal navigation. Menu
+and submenu buttons identify the content they control. Same-page navigation
+closes the menu and moves focus to its destination. Keyboard focus keeps the
+sticky header visible, and navigation scrolling accounts for header overlap.
+Reduced-motion preferences also disable jQuery slide animations.
+
+Contact submissions expose a busy state, announce pending work outside that
+busy region, disable duplicate submissions, and restore the form after success
+or failure. Tests intercept all submissions; no real inquiries were sent.
+
+Removed the two images requested during this review: the Tint Shoppe PPF
+package chart (`ppf-2`) and green PPF coverage illustration (`ppf-5`). Removed
+their six original/responsive files and all page and script references.
+
+Final local verification: 34 axe scans at desktop/mobile sizes, including open
+consent, gallery, FAQ, and mobile-navigation states, reported zero detected
+violations. All 26 checks at 320 CSS pixels, with and without increased text
+spacing, reported no detected text clipping or horizontal page overflow. Nine
+keyboard/form interaction scenarios and all ten privacy regression scenarios
+passed, with no uncaught script errors or missing local resources in the scan.
+
+These results do not establish full WCAG conformance or legal compliance.
+Scanner items marked incomplete (particularly contrast over images and visual
+overlap) still require judgment; they are not automatically passes. Human NVDA,
+JAWS, or VoiceOver testing and browser/assistive-technology coverage beyond
+headless Edge remain outstanding. Narrow-width and spacing checks are not a
+substitute for testing every browser zoom setting. Offsite Instagram video
+accessibility remains outside this website's control.
+
+The earlier review below is retained as history.
+
 Reviewed December 15, 2026. Scope: homepage, eight service pages, the 404 page,
 and the new accessibility-assistance page. The archived `beachy-template`
 directory is not part of the audit.

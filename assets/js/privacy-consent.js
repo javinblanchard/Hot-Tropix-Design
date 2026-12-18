@@ -116,6 +116,14 @@
     panel.querySelector('[data-reject]').addEventListener('click', function () { choose(false); });
     panel.querySelector('[data-accept]').addEventListener('click', function () { choose(true); });
     panel.querySelector('[data-close]').addEventListener('click', function () { panel.close(); });
+    panel.addEventListener('close', function () { if (opener && opener.isConnected) opener.focus(); });
+    panel.addEventListener('keydown', function (event) {
+      if (event.key !== 'Tab') return;
+      var controls = panel.querySelectorAll('a[href], button:not(:disabled)');
+      var first = controls[0], last = controls[controls.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    });
     document.querySelectorAll('[data-privacy-settings]').forEach(function (button) {
       button.addEventListener('click', function () { showSettings(button); });
     });

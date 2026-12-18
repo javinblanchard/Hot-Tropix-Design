@@ -1,0 +1,2615 @@
+{
+  "scans": [
+    {
+      "file": "404.html",
+      "width": 1440,
+      "state": "consent",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "button[data-accept=\"\"]"
+              ],
+              "html": "<button type=\"button\" data-accept=\"\">Accept advertising measurement</button>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "404.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "accessibility.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "ceramic-coating.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Ceramic Coating</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Ceramic Coating</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".mobile-large-font.text-hover-animaiton[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\" class=\"text-hover-animaiton mobile-large-font\">Home</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".menu-item-has-children > .mobile-large-font.text-hover-animaiton[href$=\"#Services\"]"
+              ],
+              "html": "<a href=\"#Services\" class=\"text-hover-animaiton mobile-large-font\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "a[href$=\"#Gallery\"]"
+              ],
+              "html": "<a href=\"#Gallery\" class=\"text-hover-animaiton mobile-large-font\">Gallery</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "li:nth-child(4) > a[href$=\"#Contact\"]"
+              ],
+              "html": "<a href=\"#Contact\" class=\"text-hover-animaiton mobile-large-font\">Contact</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ak-main-header-right > a[href=\"tel:+16145821971\"] > .gap-3.align-items-center.d-flex > .ht-phone-label"
+              ],
+              "html": "<span class=\"ht-phone-label\">(614) 582-1971</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-hero-eyebrow"
+              ],
+              "html": "<p class=\"ht-hero-eyebrow\">Westerville, Ohio</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"hero-main-title-1 stle-2\">Wraps, Paint Protection &amp; Detailing</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-hero-subtitle"
+              ],
+              "html": "<p class=\"ht-hero-subtitle\">Premium automotive care and commercial vehicle branding for Central Ohio.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-primary-call"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"common-btn ht-primary-call\" data-cta-location=\"hero\">Call (614) 582-1971</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-secondary-btn"
+              ],
+              "html": "<a href=\"#Services\" class=\"ht-secondary-btn\">Explore Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-location-banner-badge"
+              ],
+              "html": "<span class=\"ht-location-banner-badge\">Visit Us</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-kicker"
+              ],
+              "html": "<p class=\"ht-location-banner-kicker\">Hot Tropix Auto Spa is easy to find in Westerville.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-title"
+              ],
+              "html": "<h2 class=\"ht-location-banner-title\">114 E. Home St, Westerville, OH 43081</h2>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal vehicle care</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > strong"
+              ],
+              "html": "<strong>Protect &amp; Refresh</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Paint protection film, ceramic coating, detailing, and custom accents.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View protection services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal and commercial</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > strong"
+              ],
+              "html": "<strong>Brand &amp; Transform</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Wraps, graphics, lettering, signage, and pinstriping.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View branding services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > span"
+              ],
+              "html": "<span>Call for an estimate</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > small"
+              ],
+              "html": "<small>Monday–Friday, 9AM–5PM</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "pinstriping.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Pinstriping</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Pinstriping</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ppf.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Paint Protection Film (PPF)</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href$=\"/#Services\"]"
+              ],
+              "html": "<a href=\"/#Services\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>PPF</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>\n                Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\" data-cta-location=\"service_cta\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL FOR AN ESTIMATE</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "privacy.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "signage.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Signage</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Signage</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "terms.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "vehicle-detailing.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Detailing</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Detailing</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "vehicle-graphics.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Graphics</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Graphics</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "vehicle-lettering.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Lettering</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Lettering</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "vehicle-wraps.html",
+      "width": 1440,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Wraps</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href$=\"/#Services\"]"
+              ],
+              "html": "<a href=\"/#Services\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Wraps</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\" data-cta-location=\"service_cta\">\n                    <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n                    <span class=\"ms-2\">CALL FOR AN ESTIMATE</span>\n                </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 1440,
+      "state": "gallery",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".ht-hero-eyebrow"
+              ],
+              "html": "<p class=\"ht-hero-eyebrow\">Westerville, Ohio</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"hero-main-title-1 stle-2\">Wraps, Paint Protection &amp; Detailing</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-hero-subtitle"
+              ],
+              "html": "<p class=\"ht-hero-subtitle\">Premium automotive care and commercial vehicle branding for Central Ohio.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-primary-call"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"common-btn ht-primary-call\" data-cta-location=\"hero\">Call (614) 582-1971</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-secondary-btn"
+              ],
+              "html": "<a href=\"#Services\" class=\"ht-secondary-btn\">Explore Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-location-banner-badge"
+              ],
+              "html": "<span class=\"ht-location-banner-badge\">Visit Us</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-kicker"
+              ],
+              "html": "<p class=\"ht-location-banner-kicker\">Hot Tropix Auto Spa is easy to find in Westerville.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-title"
+              ],
+              "html": "<h2 class=\"ht-location-banner-title\">114 E. Home St, Westerville, OH 43081</h2>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal vehicle care</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > strong"
+              ],
+              "html": "<strong>Protect &amp; Refresh</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Paint protection film, ceramic coating, detailing, and custom accents.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View protection services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal and commercial</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > strong"
+              ],
+              "html": "<strong>Brand &amp; Transform</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Wraps, graphics, lettering, signage, and pinstriping.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View branding services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > span"
+              ],
+              "html": "<span>Call for an estimate</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > small"
+              ],
+              "html": "<small>Monday–Friday, 9AM–5PM</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ppf.html",
+      "width": 1440,
+      "state": "faq-expanded",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Paint Protection Film (PPF)</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href$=\"/#Services\"]"
+              ],
+              "html": "<a href=\"/#Services\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>PPF</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-3.align-items-center.d-flex > h3"
+              ],
+              "html": "<h3>(614) 582-1971</h3>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".gap-2.d-flex[target=\"_blank\"] > span:nth-child(2)"
+              ],
+              "html": "<span>114 E Home St <br>\n                Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\" data-cta-location=\"service_cta\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL FOR AN ESTIMATE</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "state": "consent",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "#ht-consent-description"
+              ],
+              "html": "<p id=\"ht-consent-description\">With your permission, we use Google Ads cookies to measure ad results, including calls and successful contact form submissions. Google receives browsing and device information for this measurement. Personalized advertising is disabled.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+            },
+            {
+              "target": [
+                "dialog > p:nth-child(3)"
+              ],
+              "html": "<p>You can use the website and contact us without accepting. We save your choice on this browser for 180 days. Change it anytime using Privacy settings.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "404.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "accessibility.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "ceramic-coating.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Ceramic Coating</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Ceramic Coating</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".ht-hero-eyebrow"
+              ],
+              "html": "<p class=\"ht-hero-eyebrow\">Westerville, Ohio</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"hero-main-title-1 stle-2\">Wraps, Paint Protection &amp; Detailing</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-hero-subtitle"
+              ],
+              "html": "<p class=\"ht-hero-subtitle\">Premium automotive care and commercial vehicle branding for Central Ohio.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-primary-call"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"common-btn ht-primary-call\" data-cta-location=\"hero\">Call (614) 582-1971</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-secondary-btn"
+              ],
+              "html": "<a href=\"#Services\" class=\"ht-secondary-btn\">Explore Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-location-banner-badge"
+              ],
+              "html": "<span class=\"ht-location-banner-badge\">Visit Us</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-kicker"
+              ],
+              "html": "<p class=\"ht-location-banner-kicker\">Hot Tropix Auto Spa is easy to find in Westerville.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-title"
+              ],
+              "html": "<h2 class=\"ht-location-banner-title\">114 E. Home St, Westerville, OH 43081</h2>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal vehicle care</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > strong"
+              ],
+              "html": "<strong>Protect &amp; Refresh</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Paint protection film, ceramic coating, detailing, and custom accents.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View protection services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal and commercial</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > strong"
+              ],
+              "html": "<strong>Brand &amp; Transform</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Wraps, graphics, lettering, signage, and pinstriping.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View branding services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > span"
+              ],
+              "html": "<span>Call for an estimate</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > small"
+              ],
+              "html": "<small>Monday–Friday, 9AM–5PM</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "pinstriping.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Pinstriping</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Pinstriping</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ppf.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Paint Protection Film (PPF)</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href$=\"/#Services\"]"
+              ],
+              "html": "<a href=\"/#Services\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>PPF</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\" data-cta-location=\"service_cta\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL FOR AN ESTIMATE</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "privacy.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "signage.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Signage</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Signage</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "terms.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "file": "vehicle-detailing.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Detailing</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Detailing</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "vehicle-graphics.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Graphics</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Graphics</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "vehicle-lettering.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Lettering</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Lettering</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL (614) 582-1971</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "vehicle-wraps.html",
+      "width": 390,
+      "state": "content",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Vehicle Wraps</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href$=\"/#Services\"]"
+              ],
+              "html": "<a href=\"/#Services\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>Vehicle Wraps</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\" data-cta-location=\"service_cta\">\n                    <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n                    <span class=\"ms-2\">CALL FOR AN ESTIMATE</span>\n                </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "state": "mobile-menu",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".justify-content-center.d-flex[href=\"tel:+16145821971\"] > .gap-3.align-items-center.d-flex > .ht-phone-label"
+              ],
+              "html": "<span class=\"ht-phone-label\">(614) 582-1971</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "state": "mobile-services",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".justify-content-center.d-flex[href=\"tel:+16145821971\"] > .gap-3.align-items-center.d-flex > .ht-phone-label"
+              ],
+              "html": "<span class=\"ht-phone-label\">(614) 582-1971</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "index.html",
+      "width": 390,
+      "state": "gallery",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".ht-hero-eyebrow"
+              ],
+              "html": "<p class=\"ht-hero-eyebrow\">Westerville, Ohio</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"hero-main-title-1 stle-2\">Wraps, Paint Protection &amp; Detailing</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-hero-subtitle"
+              ],
+              "html": "<p class=\"ht-hero-subtitle\">Premium automotive care and commercial vehicle branding for Central Ohio.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background image"
+            },
+            {
+              "target": [
+                ".ht-primary-call"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"common-btn ht-primary-call\" data-cta-location=\"hero\">Call (614) 582-1971</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-secondary-btn"
+              ],
+              "html": "<a href=\"#Services\" class=\"ht-secondary-btn\">Explore Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+            },
+            {
+              "target": [
+                ".ht-location-banner-badge"
+              ],
+              "html": "<span class=\"ht-location-banner-badge\">Visit Us</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-kicker"
+              ],
+              "html": "<p class=\"ht-location-banner-kicker\">Hot Tropix Auto Spa is easy to find in Westerville.</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-location-banner-title"
+              ],
+              "html": "<h2 class=\"ht-location-banner-title\">114 E. Home St, Westerville, OH 43081</h2>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal vehicle care</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > strong"
+              ],
+              "html": "<strong>Protect &amp; Refresh</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Paint protection film, ceramic coating, detailing, and custom accents.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#protect-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View protection services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-label"
+              ],
+              "html": "<span class=\"ht-pathway-label\">Personal and commercial</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > strong"
+              ],
+              "html": "<strong>Brand &amp; Transform</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > span:nth-child(3)"
+              ],
+              "html": "<span>Wraps, graphics, lettering, signage, and pinstriping.</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "a[href$=\"#brand-services\"] > .ht-pathway-link"
+              ],
+              "html": "<span class=\"ht-pathway-link\">View branding services →</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > span"
+              ],
+              "html": "<span>Call for an estimate</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-contact-call > small"
+              ],
+              "html": "<small>Monday–Friday, 9AM–5PM</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "#gallery-dialog-title"
+              ],
+              "html": "<h2 id=\"gallery-dialog-title\">Project photo</h2>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+            },
+            {
+              "target": [
+                ".ht-gallery-dialog > p[role=\"status\"]"
+              ],
+              "html": "<p role=\"status\">1 of 6: Red sports car with a black hood in a vehicle workshop</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it partially overlaps other elements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file": "ppf.html",
+      "width": 390,
+      "state": "faq-expanded",
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                "h1"
+              ],
+              "html": "<h1 class=\"page-title\">Paint Protection Film (PPF)</h1>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href=\"/\"]"
+              ],
+              "html": "<a href=\"/\">Home /</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > a[href$=\"/#Services\"]"
+              ],
+              "html": "<a href=\"/#Services\">Services</a>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".gap-2.align-items-center.d-flex > span"
+              ],
+              "html": "<span>PPF</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-panel-location > .menu-title"
+              ],
+              "html": "<p class=\"menu-title\">Location &amp; Hours</p>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail[target=\"_blank\"] > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">114 E. Home St<br>Westerville, OH 43081</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                ".ht-footer-detail:nth-child(3) > .ht-footer-detail-copy"
+              ],
+              "html": "<span class=\"ht-footer-detail-copy\">Mon - Fri: 9AM - 5PM</span>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "small"
+              ],
+              "html": "<small>Call for an estimate</small>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            },
+            {
+              "target": [
+                "span > strong"
+              ],
+              "html": "<strong>(614) 582-1971</strong>",
+              "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+            }
+          ]
+        },
+        {
+          "id": "link-in-text-block",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".cta-btn"
+              ],
+              "html": "<a href=\"tel:+16145821971\" class=\"cta-btn\" data-cta-location=\"service_cta\">\n          <img src=\"assets/img/phone.svg\" alt=\"Phone\">\n          <span class=\"ms-2\">CALL FOR AN ESTIMATE</span>\n        </a>",
+              "summary": "Fix any of the following:\n  Element's contrast ratio could not be determined because of element overlap"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "layout": [
+    {
+      "file": "404.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "404.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "accessibility.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "accessibility.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "ceramic-coating.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "ceramic-coating.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "index.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "index.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "pinstriping.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "pinstriping.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "ppf.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "ppf.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "privacy.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "privacy.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "signage.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "signage.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "terms.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "terms.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-detailing.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-detailing.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-graphics.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-graphics.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-lettering.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-lettering.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-wraps.html",
+      "state": "320px",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    },
+    {
+      "file": "vehicle-wraps.html",
+      "state": "320px-text-spacing",
+      "width": 320,
+      "documentWidth": 320,
+      "clipped": []
+    }
+  ],
+  "errors": [],
+  "missing": []
+}

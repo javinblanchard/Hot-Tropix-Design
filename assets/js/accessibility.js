@@ -1,5 +1,9 @@
 const initializeAccessibility = () => {
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  if (window.jQuery) {
+    window.jQuery.fx.off = reducedMotion.matches;
+    reducedMotion.addEventListener('change', () => { window.jQuery.fx.off = reducedMotion.matches; });
+  }
   document.querySelectorAll('header h6').forEach(heading => {
     const label = document.createElement('span');
     label.className = 'ht-phone-label';
@@ -137,9 +141,33 @@ const initializeAccessibility = () => {
     dialog.addEventListener('close', () => opener?.focus());
   }
 
-  document.querySelectorAll('.ak-nav').forEach(nav => {
+  document.querySelectorAll('.ak-nav').forEach((nav, index) => {
     const toggle = nav.querySelector('.ak-munu_toggle');
     if (!toggle) return;
+    const list = nav.querySelector('.ak-nav_list');
+    list.id ||= `site-navigation-${index}`;
+    toggle.setAttribute('aria-controls', list.id);
+    nav.querySelectorAll('.menu-item-has-children').forEach((item, itemIndex) => {
+      const submenu = item.querySelector('ul');
+      const button = item.querySelector('.ak-munu_dropdown_toggle');
+      if (submenu && button) {
+        submenu.id ||= `service-navigation-${index}-${itemIndex}`;
+        button.setAttribute('aria-controls', submenu.id);
+      }
+    });
+    // Record same-page destinations before the template closes the mobile menu.
+    nav.addEventListener('click', event => {
+      const link = event.target.closest('a[href]');
+      if (!link || toggle.getAttribute('aria-expanded') !== 'true') return;
+      const destination = new URL(link.href, location.href);
+      if (destination.origin !== location.origin || destination.pathname !== location.pathname || !destination.hash) return;
+      const target = document.getElementById(decodeURIComponent(destination.hash.slice(1)));
+      if (target) setTimeout(() => {
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        target.focus({preventScroll: true});
+        target.scrollIntoView({block: 'start'});
+      }, 0);
+    }, true);
     nav.addEventListener('keydown', event => {
       if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
         toggle.click();
@@ -152,11 +180,26 @@ const initializeAccessibility = () => {
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
       }
     });
-    const main = document.querySelector('main');
-    const footer = document.querySelector('footer');
+    const background = new Map();
     const sync = () => {
       const open = matchMedia('(max-width: 1199.98px)').matches && toggle.getAttribute('aria-expanded') === 'true';
-      [main, footer].forEach(el => { if (el) el.inert = open; });
+      nav.setAttribute('role', open ? 'dialog' : 'navigation');
+      nav.setAttribute('aria-label', open ? 'Navigation menu' : 'Main navigation');
+      if (open) {
+        nav.setAttribute('aria-modal', 'true');
+        // Isolate every sibling branch, including legal links and header actions.
+        for (let branch = nav; branch.parentElement && branch !== document.body; branch = branch.parentElement) {
+          for (const sibling of branch.parentElement.children) {
+            if (sibling === branch || /^(SCRIPT|STYLE|LINK|DIALOG)$/.test(sibling.tagName)) continue;
+            if (!background.has(sibling)) background.set(sibling, sibling.inert);
+            sibling.inert = true;
+          }
+        }
+      } else {
+        nav.removeAttribute('aria-modal');
+        background.forEach((wasInert, el) => { el.inert = wasInert; });
+        background.clear();
+      }
     };
     new MutationObserver(sync).observe(toggle, {attributes: true, attributeFilter: ['aria-expanded']});
     window.addEventListener('resize', sync);
