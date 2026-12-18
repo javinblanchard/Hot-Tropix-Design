@@ -981,7 +981,7 @@ function mainNav() {
     "vehicle-wraps.html": ["featured.jpeg", "wraps-kevins-car-repair.jpg", "wow-windowboxes-truck-wrap.jpg"],
     "vehicle-graphics.html": ["ford-mobile-service-van-wrap.jpg", "coughlin-cars-shuttle-wrap.jpg", "graphics-14.jpg"],
     "vehicle-lettering.html": ["accurate-hvac-van-lettering.jpg", "clear-water-pools-box-truck.jpg", "lettering-5.jpeg"],
-    "ppf.html": ["ppf-1.jpg", "ppf-3.jpg", "ppf-5.jpg"],
+    "ppf.html": ["ppf-3.jpg", "ppf-5.jpg"],
     "ceramic-coating.html": ["featured.jpeg", "graphics-9.jpg"],
     "vehicle-detailing.html": ["featured.jpeg", "graphics-9.jpg"],
     "signage.html": ["corporate-wall-mural-installation.jpg", "corporate-wall-graphics-installation.jpg", "clear-water-pools-box-truck.jpg"],
