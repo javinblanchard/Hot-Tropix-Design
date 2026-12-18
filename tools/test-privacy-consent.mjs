@@ -23,10 +23,12 @@ let checks = 0;
 async function context(options = {}) {
   const ctx = await browser.newContext({ reducedMotion:'reduce', ...options });
   ctx.adRequests = [];
+  ctx.externalRequests = [];
   ctx.errors = [];
   ctx.on('page', page => page.on('pageerror', error => ctx.errors.push(error.message)));
   await ctx.route('**/*', route => {
     const url = route.request().url();
+    if (!url.startsWith(base)) ctx.externalRequests.push(url);
     if (ads.test(url)) {
       ctx.adRequests.push(url);
       // Exercise loading/queueing without sending data to Google.
@@ -45,18 +47,29 @@ async function visit(ctx, file = 'index.html') {
 }
 async function check(label, fn) { await fn(); checks++; console.log('PASS', label); }
 try {
-  await check('Every published page and former tracking template blocks Google before acceptance', async () => {
+  await check('Every published page uses local fonts and makes no external requests before acceptance', async () => {
     const ctx = await context();
-    const files = (await fs.readdir(root)).filter(f=>f.endsWith('.html')).concat('beachy-template/index-beachy.html');
+    const files = (await fs.readdir(root)).filter(f=>f.endsWith('.html'));
     for (const file of files) {
       const page = await visit(ctx, file);
       assert.equal(await page.locator('.ht-consent[open]').count(), 1, file);
       assert.equal(await page.locator('[data-privacy-settings]').count(), 1, file);
+      await page.evaluate(()=>document.fonts.ready);
+      assert.equal(await page.evaluate(()=>document.fonts.check('400 18px Sarabun')), true, file);
+      assert.equal(await page.evaluate(()=>document.fonts.check('700 32px Oxanium')), true, file);
       await page.close();
     }
     assert.equal(ctx.adRequests.length, 0);
+    assert.deepEqual(ctx.externalRequests, []);
     assert.deepEqual(ctx.errors, []);
     await ctx.close();
+  });
+  await check('Old template pages are removed and remaining template assets are excluded from Pages', async () => {
+    for (const file of ['beachy-template/contact.html','beachy-template/index-beachy.html']) {
+      const response = await fetch(`${base}/${file}`);
+      assert.equal(response.status, 404, file);
+    }
+    assert.match(await fs.readFile('_config.yml','utf8'), /exclude:\s*\n\s*- beachy-template/);
   });
   const ctx = await context();
   const page = await visit(ctx);

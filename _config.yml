@@ -1,0 +1,3 @@
+# Keep unused template assets out of the GitHub Pages output.
+exclude:
+  - beachy-template
