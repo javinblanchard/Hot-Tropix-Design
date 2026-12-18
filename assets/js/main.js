@@ -974,8 +974,8 @@ function mainNav() {
     "ppf.html": "../img/gallery/ppf-3-1280.webp",
     "ceramic-coating.html": "../img/gallery/featured-1280.webp",
     "vehicle-detailing.html": "../img/gallery/graphics-9-1280.webp",
-    "signage.html": "../img/gallery/graphics-17-1280.webp",
-    "pinstriping.html": "../img/gallery/graphics-16-1280.webp"
+    "signage.html": "../img/gallery/corporate-wall-mural-installation-1280.webp",
+    "pinstriping.html": "../img/gallery/graphics-1-1280.webp"
   };
   const serviceWork = {
     "vehicle-wraps.html": ["featured.jpeg", "wraps-kevins-car-repair.jpg", "wow-windowboxes-truck-wrap.jpg"],
@@ -984,8 +984,8 @@ function mainNav() {
     "ppf.html": ["ppf-1.jpg", "ppf-3.jpg", "ppf-5.jpg"],
     "ceramic-coating.html": ["featured.jpeg", "graphics-9.jpg"],
     "vehicle-detailing.html": ["featured.jpeg", "graphics-9.jpg"],
-    "signage.html": ["graphics-17.jpg", "clear-water-pools-box-truck.jpg", "wraps-3.jpeg"],
-    "pinstriping.html": ["graphics-16.jpg", "graphics-15.jpg", "graphics-10.jpg"]
+    "signage.html": ["corporate-wall-mural-installation.jpg", "corporate-wall-graphics-installation.jpg", "clear-water-pools-box-truck.jpg"],
+    "pinstriping.html": ["graphics-1.jpg", "graphics-15.jpg", "graphics-10.jpg"]
   };
 
   if (body.classList.contains("service-page")) {
